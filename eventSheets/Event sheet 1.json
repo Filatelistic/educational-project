@@ -59,21 +59,12 @@
 					}
 				},
 				{
-					"id": "set-angle-of-motion",
-					"objectClass": "Player",
-					"sid": 837143041619121,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"angle": "Player.Direction = \"left\" ? 180 : 0"
-					}
-				},
-				{
 					"id": "set-speed",
 					"objectClass": "Player",
-					"sid": 514749430650409,
+					"sid": 334418171569358,
 					"behaviorType": "Bullet",
 					"parameters": {
-						"speed": "1500"
+						"speed": "800"
 					}
 				},
 				{
@@ -129,20 +120,20 @@
 			],
 			"actions": [
 				{
+					"id": "set-angle-of-motion",
+					"objectClass": "Player",
+					"sid": 756310692651028,
+					"behaviorType": "Bullet",
+					"parameters": {
+						"angle": "180"
+					}
+				},
+				{
 					"id": "set-mirrored",
 					"objectClass": "Player",
 					"sid": 661980718739086,
 					"parameters": {
 						"state": "mirrored"
-					}
-				},
-				{
-					"id": "set-instvar-value",
-					"objectClass": "Player",
-					"sid": 840606645797044,
-					"parameters": {
-						"instance-variable": "Direction",
-						"value": "\"left\""
 					}
 				},
 				{
@@ -171,20 +162,20 @@
 			],
 			"actions": [
 				{
+					"id": "set-angle-of-motion",
+					"objectClass": "Player",
+					"sid": 791665006318995,
+					"behaviorType": "Bullet",
+					"parameters": {
+						"angle": "0"
+					}
+				},
+				{
 					"id": "set-mirrored",
 					"objectClass": "Player",
 					"sid": 521619942231141,
 					"parameters": {
 						"state": "not-mirrored"
-					}
-				},
-				{
-					"id": "set-instvar-value",
-					"objectClass": "Player",
-					"sid": 735892652711046,
-					"parameters": {
-						"instance-variable": "Direction",
-						"value": "\"right\""
 					}
 				},
 				{
@@ -293,9 +284,9 @@
 				{
 					"id": "on-key-pressed",
 					"objectClass": "Keyboard",
-					"sid": 908329023555395,
+					"sid": 845406357467018,
 					"parameters": {
-						"key": 87
+						"key": 32
 					}
 				}
 			],
@@ -311,6 +302,149 @@
 				}
 			],
 			"sid": 614357344997923
+		},
+		{
+			"bookmark": true,
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 495876874281445,
+					"parameters": {
+						"key": 68
+					}
+				},
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 630974609003613,
+					"parameters": {
+						"key": 87
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-angle-of-motion",
+					"objectClass": "Player",
+					"sid": 926900223884366,
+					"behaviorType": "Bullet",
+					"parameters": {
+						"angle": "-45"
+					}
+				}
+			],
+			"sid": 228790855507236
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 532681687494053,
+					"parameters": {
+						"key": 65
+					}
+				},
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 974332397266454,
+					"parameters": {
+						"key": 87
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-angle-of-motion",
+					"objectClass": "Player",
+					"sid": 334932244726877,
+					"behaviorType": "Bullet",
+					"parameters": {
+						"angle": "-135"
+					}
+				}
+			],
+			"sid": 466859038538565
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Keyboard",
+					"sid": 781117261642955,
+					"parameters": {
+						"key": 83
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "fall-through",
+					"objectClass": "Player",
+					"sid": 275341062130862,
+					"behaviorType": "Platform"
+				}
+			],
+			"sid": 223709173675604
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Player",
+					"sid": 548093539706348,
+					"parameters": {
+						"object": "Gear"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "Gear",
+					"sid": 358943867459045
+				},
+				{
+					"id": "set-boolean-instvar",
+					"objectClass": "Player",
+					"sid": 595452448819589,
+					"parameters": {
+						"instance-variable": "CanDash",
+						"value": "true"
+					}
+				}
+			],
+			"sid": 913108839697843
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 331782270638479,
+					"parameters": {
+						"object": "NPC"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "Text",
+					"sid": 793945603834581,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 617387137597713
 		}
 	],
 	"sid": 762621036002589

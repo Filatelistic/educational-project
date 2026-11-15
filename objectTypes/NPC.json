@@ -1,0 +1,52 @@
+{
+	"name": "NPC",
+	"plugin-id": "Sprite",
+	"sid": 807707030281540,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 33,
+						"height": 66,
+						"originX": 0.46412846412846415,
+						"originY": 0.3484848484848485,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8417008,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.015151515151515152,
+								0.9696969696969697,
+								0.015151515151515152,
+								0.9696969696969697,
+								0.9797979797979797,
+								0,
+								0.9797979797979797
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 820534036318488,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

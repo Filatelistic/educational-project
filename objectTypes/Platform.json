@@ -1,0 +1,58 @@
+{
+	"name": "Platform",
+	"plugin-id": "Sprite",
+	"sid": 955688855168070,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "jumpthru",
+			"name": "Jumpthru",
+			"sid": 629645677500985
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 128,
+						"height": 18,
+						"originX": 0.5,
+						"originY": -0.25985663082437277,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5527774,
+						"collisionPoly": {
+							"points": [
+								0.003968253968253968,
+								0.05555555555555555,
+								0.996031746031746,
+								0.05555555555555555,
+								0.996031746031746,
+								0.9348864994026285,
+								0.003968253968253968,
+								0.9348864994026285
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 745836468572679,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}
