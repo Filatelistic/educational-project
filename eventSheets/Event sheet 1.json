@@ -70,9 +70,9 @@
 				{
 					"id": "wait",
 					"objectClass": "System",
-					"sid": 121742616059193,
+					"sid": 129887008007840,
 					"parameters": {
-						"seconds": "0.15",
+						"seconds": "0.25",
 						"use-timescale": true
 					}
 				},
