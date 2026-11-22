@@ -445,6 +445,33 @@
 				}
 			],
 			"sid": 617387137597713
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 809595535431016
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "BackgroundAudio",
+					"sid": 162134173614516,
+					"parameters": {
+						"audio-file": {
+							"path": "background-music"
+						},
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"BackgroundMusic\""
+					}
+				}
+			],
+			"sid": 311747957770192
 		}
 	],
 	"sid": 762621036002589

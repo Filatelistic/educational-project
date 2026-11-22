@@ -1,0 +1,24 @@
+{
+	"name": "BackgroundAudio",
+	"plugin-id": "Audio",
+	"sid": 579343569662997,
+	"singleglobal-inst": {
+		"type": "BackgroundAudio",
+		"properties": {
+			"timescale-audio": "off",
+			"save-load": "all",
+			"play-in-background": false,
+			"latency-hint": "interactive",
+			"enable-multiple-tags": true,
+			"panning-model": "hrtf",
+			"distance-model": "inverse",
+			"listener-z-height": 600,
+			"reference-distance": 600,
+			"maximum-distance": 10000,
+			"roll-off-factor": 1
+		},
+		"uid": 10,
+		"sid": 506854922192527,
+		"tags": ""
+	}
+}
