@@ -1,0 +1,66 @@
+{
+	"name": "Спрайт",
+	"plugin-id": "Sprite",
+	"sid": 841579779349396,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Rotate",
+			"name": "Поворот",
+			"sid": 401279718968639
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 901,
+						"height": 900,
+						"originX": 0.4961154273029967,
+						"originY": 0.5022222222222222,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5694790,
+						"collisionPoly": {
+							"points": [
+								0.49278579356270813,
+								0.0011111111111111111,
+								1,
+								0,
+								1,
+								0.5055556742350259,
+								1,
+								1,
+								1,
+								1,
+								0,
+								1,
+								0,
+								1,
+								0,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 720818995220802,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

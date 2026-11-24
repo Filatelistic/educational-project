@@ -2,6 +2,16 @@
 	"name": "Event sheet 1",
 	"events": [
 		{
+			"eventType": "variable",
+			"name": "IsSlowMo",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 686955372376138
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -472,6 +482,102 @@
 				}
 			],
 			"sid": 311747957770192
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 951093218355383,
+					"parameters": {
+						"key": 82
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 482249221167362,
+					"parameters": {
+						"variable": "IsSlowMo",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 671311290760625,
+					"parameters": {
+						"variable": "IsSlowMo",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-time-scale",
+					"objectClass": "System",
+					"sid": 856074036837544,
+					"parameters": {
+						"time-scale": "0.3"
+					}
+				},
+				{
+					"id": "set-object-time-scale",
+					"objectClass": "System",
+					"sid": 168517304156873,
+					"parameters": {
+						"object": "Player",
+						"time-scale": "1.0"
+					}
+				},
+				{
+					"id": "set-playback-rate",
+					"objectClass": "BackgroundAudio",
+					"sid": 980799477799816,
+					"parameters": {
+						"tag": "\"BackgroundMusic\"",
+						"playback-rate": "0.5"
+					}
+				},
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 662399871226894,
+					"parameters": {
+						"seconds": "1",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "set-time-scale",
+					"objectClass": "System",
+					"sid": 138807988794620,
+					"parameters": {
+						"time-scale": "1.0"
+					}
+				},
+				{
+					"id": "set-playback-rate",
+					"objectClass": "BackgroundAudio",
+					"sid": 148500651277847,
+					"parameters": {
+						"tag": "\"BackgroundMusic\"",
+						"playback-rate": "1.0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 262679802683431,
+					"parameters": {
+						"variable": "IsSlowMo",
+						"value": "0"
+					}
+				}
+			],
+			"sid": 511936666019485
 		}
 	],
 	"sid": 762621036002589
