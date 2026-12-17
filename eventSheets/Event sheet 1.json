@@ -15,111 +15,6 @@
 			"eventType": "block",
 			"conditions": [
 				{
-					"id": "on-key-pressed",
-					"objectClass": "Keyboard",
-					"sid": 551406276070932,
-					"parameters": {
-						"key": 16
-					}
-				},
-				{
-					"id": "is-boolean-instance-variable-set",
-					"objectClass": "Player",
-					"sid": 982614093089796,
-					"parameters": {
-						"instance-variable": "CanDash"
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "set-boolean-instvar",
-					"objectClass": "Player",
-					"sid": 557113400975476,
-					"parameters": {
-						"instance-variable": "IsDashing",
-						"value": "true"
-					}
-				},
-				{
-					"id": "set-boolean-instvar",
-					"objectClass": "Player",
-					"sid": 359441507846105,
-					"parameters": {
-						"instance-variable": "CanDash",
-						"value": "false"
-					}
-				},
-				{
-					"id": "set-enabled",
-					"objectClass": "Player",
-					"sid": 634965884657009,
-					"behaviorType": "Platform",
-					"parameters": {
-						"state": "disabled"
-					}
-				},
-				{
-					"id": "set-enabled",
-					"objectClass": "Player",
-					"sid": 247660866259222,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"state": "enabled"
-					}
-				},
-				{
-					"id": "set-speed",
-					"objectClass": "Player",
-					"sid": 334418171569358,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"speed": "800"
-					}
-				},
-				{
-					"id": "wait",
-					"objectClass": "System",
-					"sid": 129887008007840,
-					"parameters": {
-						"seconds": "0.25",
-						"use-timescale": true
-					}
-				},
-				{
-					"id": "set-boolean-instvar",
-					"objectClass": "Player",
-					"sid": 454579413253504,
-					"parameters": {
-						"instance-variable": "IsDashing",
-						"value": "false"
-					}
-				},
-				{
-					"id": "set-enabled",
-					"objectClass": "Player",
-					"sid": 415731286142627,
-					"behaviorType": "Platform",
-					"parameters": {
-						"state": "enabled"
-					}
-				},
-				{
-					"id": "set-enabled",
-					"objectClass": "Player",
-					"sid": 825096243565854,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"state": "disabled"
-					}
-				}
-			],
-			"sid": 709029576228659
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
 					"id": "key-is-down",
 					"objectClass": "Keyboard",
 					"sid": 494084695938748,
@@ -129,15 +24,6 @@
 				}
 			],
 			"actions": [
-				{
-					"id": "set-angle-of-motion",
-					"objectClass": "Player",
-					"sid": 756310692651028,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"angle": "180"
-					}
-				},
 				{
 					"id": "set-mirrored",
 					"objectClass": "Player",
@@ -171,15 +57,6 @@
 				}
 			],
 			"actions": [
-				{
-					"id": "set-angle-of-motion",
-					"objectClass": "Player",
-					"sid": 791665006318995,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"angle": "0"
-					}
-				},
 				{
 					"id": "set-mirrored",
 					"objectClass": "Player",
@@ -246,15 +123,6 @@
 						"animation": "\"Idle\"",
 						"from": "beginning"
 					}
-				},
-				{
-					"id": "set-boolean-instvar",
-					"objectClass": "Player",
-					"sid": 714260293462384,
-					"parameters": {
-						"instance-variable": "CanDash",
-						"value": "true"
-					}
 				}
 			],
 			"sid": 541798170946896
@@ -289,98 +157,6 @@
 			"sid": 386336747410447
 		},
 		{
-			"bookmark": true,
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-key-pressed",
-					"objectClass": "Keyboard",
-					"sid": 845406357467018,
-					"parameters": {
-						"key": 32
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "simulate-control",
-					"objectClass": "Player",
-					"sid": 815050403793058,
-					"behaviorType": "Platform",
-					"parameters": {
-						"control": "jump"
-					}
-				}
-			],
-			"sid": 614357344997923
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "key-is-down",
-					"objectClass": "Keyboard",
-					"sid": 495876874281445,
-					"parameters": {
-						"key": 68
-					}
-				},
-				{
-					"id": "key-is-down",
-					"objectClass": "Keyboard",
-					"sid": 630974609003613,
-					"parameters": {
-						"key": 87
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "set-angle-of-motion",
-					"objectClass": "Player",
-					"sid": 926900223884366,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"angle": "-45"
-					}
-				}
-			],
-			"sid": 228790855507236
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "key-is-down",
-					"objectClass": "Keyboard",
-					"sid": 532681687494053,
-					"parameters": {
-						"key": 65
-					}
-				},
-				{
-					"id": "key-is-down",
-					"objectClass": "Keyboard",
-					"sid": 974332397266454,
-					"parameters": {
-						"key": 87
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "set-angle-of-motion",
-					"objectClass": "Player",
-					"sid": 334932244726877,
-					"behaviorType": "Bullet",
-					"parameters": {
-						"angle": "-135"
-					}
-				}
-			],
-			"sid": 466859038538565
-		},
-		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -406,60 +182,6 @@
 			"eventType": "block",
 			"conditions": [
 				{
-					"id": "on-collision-with-another-object",
-					"objectClass": "Player",
-					"sid": 548093539706348,
-					"parameters": {
-						"object": "Gear"
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "destroy",
-					"objectClass": "Gear",
-					"sid": 358943867459045
-				},
-				{
-					"id": "set-boolean-instvar",
-					"objectClass": "Player",
-					"sid": 595452448819589,
-					"parameters": {
-						"instance-variable": "CanDash",
-						"value": "true"
-					}
-				}
-			],
-			"sid": 913108839697843
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "is-overlapping-another-object",
-					"objectClass": "Player",
-					"sid": 331782270638479,
-					"parameters": {
-						"object": "NPC"
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "set-visible",
-					"objectClass": "Text",
-					"sid": 793945603834581,
-					"parameters": {
-						"visibility": "visible"
-					}
-				}
-			],
-			"sid": 617387137597713
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
 					"id": "on-start-of-layout",
 					"objectClass": "System",
 					"sid": 809595535431016
@@ -475,7 +197,7 @@
 							"path": "background-music"
 						},
 						"loop": "looping",
-						"volume": "0",
+						"volume": "-14",
 						"stereo-pan": "0",
 						"tag-optional": "\"BackgroundMusic\""
 					}
@@ -487,13 +209,101 @@
 			"eventType": "block",
 			"conditions": [
 				{
-					"id": "on-key-pressed",
-					"objectClass": "Keyboard",
-					"sid": 951093218355383,
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 482249221167362,
 					"parameters": {
-						"key": 82
+						"variable": "IsSlowMo",
+						"comparison": 0,
+						"value": "1"
 					}
 				},
+				{
+					"id": "trigger-once-while-true",
+					"objectClass": "System",
+					"sid": 684205582744590
+				}
+			],
+			"actions": [
+				{
+					"id": "set-playback-rate",
+					"objectClass": "BackgroundAudio",
+					"sid": 980799477799816,
+					"parameters": {
+						"tag": "\"BackgroundMusic\"",
+						"playback-rate": "0.53"
+					}
+				}
+			],
+			"sid": 511936666019987
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 482249221167362,
+					"parameters": {
+						"variable": "IsSlowMo",
+						"comparison": 0,
+						"value": "2"
+					}
+				},
+				{
+					"id": "trigger-once-while-true",
+					"objectClass": "System",
+					"sid": 351646716904751
+				}
+			],
+			"actions": [
+				{
+					"id": "set-playback-rate",
+					"objectClass": "BackgroundAudio",
+					"sid": 980799477799816,
+					"parameters": {
+						"tag": "\"BackgroundMusic\"",
+						"playback-rate": "1.35"
+					}
+				}
+			],
+			"sid": 511936666019988
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 482249221167362,
+					"parameters": {
+						"variable": "IsSlowMo",
+						"comparison": 0,
+						"value": "3"
+					}
+				},
+				{
+					"id": "trigger-once-while-true",
+					"objectClass": "System",
+					"sid": 151984967583503
+				}
+			],
+			"actions": [
+				{
+					"id": "set-playback-rate",
+					"objectClass": "BackgroundAudio",
+					"sid": 980799477799816,
+					"parameters": {
+						"tag": "\"BackgroundMusic\"",
+						"playback-rate": "0.25"
+					}
+				}
+			],
+			"sid": 511936666019989
+		},
+		{
+			"eventType": "block",
+			"conditions": [
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
@@ -503,81 +313,25 @@
 						"comparison": 0,
 						"value": "0"
 					}
+				},
+				{
+					"id": "trigger-once-while-true",
+					"objectClass": "System",
+					"sid": 882171650175176
 				}
 			],
 			"actions": [
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 671311290760625,
-					"parameters": {
-						"variable": "IsSlowMo",
-						"value": "1"
-					}
-				},
-				{
-					"id": "set-time-scale",
-					"objectClass": "System",
-					"sid": 856074036837544,
-					"parameters": {
-						"time-scale": "0.3"
-					}
-				},
-				{
-					"id": "set-object-time-scale",
-					"objectClass": "System",
-					"sid": 168517304156873,
-					"parameters": {
-						"object": "Player",
-						"time-scale": "1.0"
-					}
-				},
 				{
 					"id": "set-playback-rate",
 					"objectClass": "BackgroundAudio",
 					"sid": 980799477799816,
 					"parameters": {
 						"tag": "\"BackgroundMusic\"",
-						"playback-rate": "0.5"
-					}
-				},
-				{
-					"id": "wait",
-					"objectClass": "System",
-					"sid": 662399871226894,
-					"parameters": {
-						"seconds": "1",
-						"use-timescale": true
-					}
-				},
-				{
-					"id": "set-time-scale",
-					"objectClass": "System",
-					"sid": 138807988794620,
-					"parameters": {
-						"time-scale": "1.0"
-					}
-				},
-				{
-					"id": "set-playback-rate",
-					"objectClass": "BackgroundAudio",
-					"sid": 148500651277847,
-					"parameters": {
-						"tag": "\"BackgroundMusic\"",
-						"playback-rate": "1.0"
-					}
-				},
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 262679802683431,
-					"parameters": {
-						"variable": "IsSlowMo",
-						"value": "0"
+						"playback-rate": "1"
 					}
 				}
 			],
-			"sid": 511936666019485
+			"sid": 511936666019986
 		}
 	],
 	"sid": 762621036002589

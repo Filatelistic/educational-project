@@ -18,27 +18,15 @@
 			{
 				"frames": [
 					{
-						"width": 1570,
-						"height": 129,
-						"originX": 0.708067940552017,
-						"originY": 0.38349293205654356,
+						"width": 1536,
+						"height": 100,
+						"originX": 0.5,
+						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 5923433,
-						"collisionPoly": {
-							"points": [
-								1,
-								0.031007751937984496,
-								0.9985138004246285,
-								1,
-								0,
-								0.9844961240310077,
-								0,
-								0.023255813953488372
-							]
-						},
+						"imageSpriteId": 78551023,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""

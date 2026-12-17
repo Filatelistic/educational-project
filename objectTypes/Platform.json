@@ -18,27 +18,15 @@
 			{
 				"frames": [
 					{
-						"width": 1570,
-						"height": 227,
+						"width": 320,
+						"height": 40,
 						"originX": 0.5,
-						"originY": -1.2652171853536074,
+						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 5527774,
-						"collisionPoly": {
-							"points": [
-								0.004600141542816702,
-								0,
-								0.9953998584571834,
-								0,
-								0.9953998584571834,
-								1,
-								0.004600141542816702,
-								1
-							]
-						},
+						"imageSpriteId": 78551021,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
@@ -46,6 +34,31 @@
 				],
 				"sid": 745836468572679,
 				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 1570,
+						"height": 227,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 78551020,
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 632219800172540,
+				"name": "Steam",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

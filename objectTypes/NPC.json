@@ -45,6 +45,121 @@
 				"repeatCount": 1,
 				"repeatTo": 0,
 				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 1086,
+						"height": 1448,
+						"originX": 0.47,
+						"originY": 0.55,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 76654906,
+						"collisionPoly": {
+							"points": [
+								0.3,
+								0.22000000000000008,
+								0.64,
+								0.22000000000000008,
+								0.64,
+								0.93,
+								0.3,
+								0.93
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 1086,
+						"height": 1448,
+						"originX": 0.47,
+						"originY": 0.54,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 76654907,
+						"collisionPoly": {
+							"points": [
+								0.3,
+								0.21000000000000008,
+								0.64,
+								0.21000000000000008,
+								0.64,
+								0.92,
+								0.3,
+								0.92
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 1086,
+						"height": 1448,
+						"originX": 0.47,
+						"originY": 0.5599999999999999,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 76654908,
+						"collisionPoly": {
+							"points": [
+								0.3,
+								0.22999999999999998,
+								0.64,
+								0.22999999999999998,
+								0.64,
+								0.94,
+								0.3,
+								0.94
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 1086,
+						"height": 1448,
+						"originX": 0.47,
+						"originY": 0.5599999999999999,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 76654909,
+						"collisionPoly": {
+							"points": [
+								0.3,
+								0.22999999999999998,
+								0.64,
+								0.22999999999999998,
+								0.64,
+								0.94,
+								0.3,
+								0.94
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 882393881818880,
+				"name": "Architect",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 4
 			}
 		],
 		"subfolders": []

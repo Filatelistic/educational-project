@@ -1,15 +1,15 @@
 {
-	"name": "Sprite",
+	"name": "Camera",
 	"plugin-id": "Sprite",
-	"sid": 890831347616057,
+	"sid": 991822754879476,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
 	"instanceVariables": [],
 	"behaviorTypes": [
 		{
-			"behaviorId": "solid",
-			"name": "Solid",
-			"sid": 607729815713018
+			"behaviorId": "scrollto",
+			"name": "СледитьЗа",
+			"sid": 481397265444191
 		}
 	],
 	"effectTypes": [],
@@ -26,13 +26,13 @@
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 2094712,
+						"imageSpriteId": 9036539,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 670552444320412,
+				"sid": 461411544127989,
 				"name": "Animation 1",
 				"isLooping": false,
 				"isPingPong": false,

@@ -7,6 +7,90 @@
 			"subLayers": [],
 			"instances": [
 				{
+					"type": "Camera",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 14,
+					"sid": 909598182570904,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"СледитьЗа": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 960,
+						"y": 1620,
+						"width": 54,
+						"height": 54,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "level1_background",
+					"properties": {
+						"initially-visible": true,
+						"origin": "top-left",
+						"wrap-horizontal": "repeat",
+						"wrap-vertical": "repeat",
+						"image-offset-x": 0,
+						"image-offset-y": 0,
+						"image-scale-x": 1,
+						"image-scale-y": 1,
+						"image-angle": 0,
+						"enable-tile-randomization": false,
+						"x-random": 1,
+						"y-random": 1,
+						"angle-random": 1,
+						"blend-margin-x": 0.1,
+						"blend-margin-y": 0.1
+					},
+					"uid": 13,
+					"sid": 745190422641457,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 0,
+						"y": 1080,
+						"width": 1920,
+						"height": 1080,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							0.8509803921568627,
+							0.8509803921568627,
+							0.8509803921568627,
+							0.8
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
 					"type": "ТайловыйФон2",
 					"properties": {
 						"initially-visible": true,
@@ -34,10 +118,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": -7,
-						"y": -2,
+						"x": 0,
+						"y": 0,
 						"width": 1920,
-						"height": 1088,
+						"height": 1080,
 						"originX": 0,
 						"originY": 0,
 						"color": [
@@ -54,7 +138,7 @@
 					"type": "Player",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Run",
+						"initial-animation": "Idle",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -100,12 +184,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 175.17704227743843,
-						"y": 935.4404675759764,
-						"width": 102.98432584744023,
-						"height": 136.7566161106619,
-						"originX": 0.5,
-						"originY": 0.49230769230769234,
+						"x": 170,
+						"y": 2004,
+						"width": 138,
+						"height": 138,
+						"originX": 0.47,
+						"originY": 0.54,
 						"color": [
 							1,
 							1,
@@ -141,12 +225,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 505,
-						"y": 859,
-						"width": 183.0187057211038,
-						"height": 30.804484749991634,
+						"x": 550,
+						"y": 1935,
+						"width": 250,
+						"height": 30,
 						"originX": 0.5,
-						"originY": -1.2652171853536074,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -176,12 +260,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 787,
-						"y": 838,
-						"width": 52.368988130978735,
-						"height": 52.60921284717589,
-						"originX": 5.900040326645832,
-						"originY": 0.599202167695319,
+						"x": 735,
+						"y": 1760,
+						"width": 62,
+						"height": 62,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -210,10 +294,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1521,
-						"y": 946,
-						"width": 55,
-						"height": 106,
+						"x": 375,
+						"y": 1992,
+						"width": 130,
+						"height": 176,
 						"originX": 0.46412846412846415,
 						"originY": 0.3484848484848485,
 						"color": [
@@ -229,21 +313,21 @@
 				{
 					"type": "Text",
 					"properties": {
-						"text": "You are good",
+						"text": "",
 						"enable-bbcode": true,
-						"font": "TimeaNewRoman",
-						"size": 44,
+						"font": "Consolas",
+						"size": 19,
 						"line-height": 0,
 						"bold": true,
 						"italic": false,
 						"color": [
-							0,
-							0,
-							0,
+							1,
+							0.91,
+							0.7,
 							1
 						],
-						"horizontal-alignment": "left",
-						"vertical-alignment": "top",
+						"horizontal-alignment": "center",
+						"vertical-alignment": "center",
 						"wrapping": "word",
 						"text-direction": "ltr",
 						"icon-set": -1,
@@ -260,8 +344,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 782,
-						"y": 337,
+						"x": 781,
+						"y": 1413,
 						"width": 341,
 						"height": 89,
 						"originX": 0,
@@ -302,11 +386,11 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 32,
-						"y": 544,
+						"x": 31,
+						"y": 1620,
 						"width": 96,
 						"height": 1080,
-						"originX": 0.5027027027027027,
+						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
 							1,
@@ -343,12 +427,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 862,
-						"y": 764,
-						"width": 183.0187057211038,
-						"height": 30.804484749991634,
+						"x": 880,
+						"y": 1795,
+						"width": 260,
+						"height": 30,
 						"originX": 0.5,
-						"originY": -1.2652171853536074,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -386,11 +470,11 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1888,
-						"y": 544,
+						"x": 1887,
+						"y": 1620,
 						"width": 96,
 						"height": 1080,
-						"originX": 0.5027027027027027,
+						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
 							1,
@@ -429,12 +513,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1376,
-						"y": 1036.2717738258093,
-						"width": 1952,
-						"height": 96,
-						"originX": 0.708067940552017,
-						"originY": 0.38349293205654356,
+						"x": 960,
+						"y": 2120,
+						"width": 1780,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -442,8 +526,7 @@
 							1
 						],
 						"z": 0,
-						"angle": 0,
-						"sampling": "nearest"
+						"angle": 0
 					}
 				},
 				{
@@ -465,13 +548,13 @@
 								"speed": 90,
 								"acceleration": 0,
 								"rotation-type": "2d",
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
 						"Solid": {
 							"properties": {
-								"enabled": true,
+								"enabled": false,
 								"use-instance-tags": true,
 								"tags": ""
 							}
@@ -481,12 +564,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1561,
-						"y": 692,
-						"width": 406.7857626154911,
-						"height": 406.3342800820666,
-						"originX": 0.4961154273029967,
-						"originY": 0.5022222222222222,
+						"x": 1110,
+						"y": 1945,
+						"width": 225,
+						"height": 225,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -500,14 +583,14 @@
 				{
 					"type": "FadeOverlay",
 					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initially-visible": false,
+						"initial-animation": "Light",
 						"initial-frame": 0,
-						"enable-collisions": true,
+						"enable-collisions": false,
 						"live-preview": false
 					},
-					"uid": 13,
-					"sid": 508443146839143,
+					"uid": 100,
+					"sid": 487840131021102,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
@@ -516,9 +599,9 @@
 					"locked": false,
 					"world": {
 						"x": 960,
-						"y": 1628,
-						"width": 1984,
-						"height": 1088,
+						"y": 1620,
+						"width": 54,
+						"height": 54,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -570,7 +653,12 @@
 	"height": 2160,
 	"unboundedScrolling": false,
 	"sampling": "nearest",
-	"ambientLight": 0.03,
+	"ambientLight": [
+		0.03,
+		0.03,
+		0.03,
+		0
+	],
 	"vpX": 1,
 	"vpY": 1,
 	"projection": "perspective",
